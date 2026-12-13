@@ -3,8 +3,13 @@ body {
     
 }
 h1 {
-    color: #9569BF
+    color: #9569BF;
 }
 #enter-house {
     font-size: 20px;
+    background-color: #9569BF;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
 }
