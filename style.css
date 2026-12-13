@@ -13,9 +13,16 @@ h1 {
     border-radius: 25px;
     cursor: pointer;
     padding: 12px  20px;
+    position: absolute;
+    left: 48.5%;
+    top: 65%;
+    transform: translate(-50%, -50%);
 }   
-img {
+#exterior img {
     max-width: 100%;
     height: auto;
+    display: block;
 }
-
+#exterior {
+    position: relative;
+}
